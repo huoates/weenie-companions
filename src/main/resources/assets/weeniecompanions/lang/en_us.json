@@ -1,0 +1,13 @@
+{
+  "itemGroup.weeniecompanions": "Example Mod Tab",
+  "block.weeniecompanions.example_block": "Example Block",
+  "item.weeniecompanions.example_item": "Example Item",
+
+  "weeniecompanions.configuration.title": "Weenie Companions Configs",
+  "weeniecompanions.configuration.section.weeniecompanions.common.toml": "Weenie Companions Configs",
+  "weeniecompanions.configuration.section.weeniecompanions.common.toml.title": "Weenie Companions Configs",
+  "weeniecompanions.configuration.items": "Item List",
+  "weeniecompanions.configuration.logDirtBlock": "Log Dirt Block",
+  "weeniecompanions.configuration.magicNumberIntroduction": "Magic Number Text",
+  "weeniecompanions.configuration.magicNumber": "Magic Number"
+}
